@@ -1,0 +1,2 @@
+litestar[standard]>=2.0
+python-multipart>=0.0.6

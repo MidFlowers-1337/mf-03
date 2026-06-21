@@ -1,0 +1,44 @@
+INFO:     Started server process [108860]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:10289 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10293 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10294 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10304 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10305 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10310 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10311 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10312 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10313 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10314 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10316 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10317 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10319 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10324 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10325 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10326 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10327 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10328 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10329 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10330 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10331 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10332 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10333 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10334 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10335 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10336 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10337 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:10352 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12526 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12527 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12528 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12529 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12537 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12540 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12541 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12542 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12543 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12544 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12545 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:12546 - "GET /api/meta HTTP/1.1" 500 Internal Server Error
